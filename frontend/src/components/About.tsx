@@ -35,38 +35,52 @@ export default function About() {
             </p>
 
             <h2>Key Features</h2>
-            <h3>Passive Virtual Encounters</h3>
-            <p>Connect with nearby, active users naturally without the pressure of live text chatting.</p>
-            <div className="about-wrapper">
-                <img className="about-img" src={Greeting}/>
-            </div>
+            <div className="features-card">
+                <div className="feature">
+                    <h3>Passive Virtual Encounters</h3>
+                    <p>Connect with nearby, active users naturally without the pressure of live text chatting.</p>
+                    <div className="about-wrapper">
+                        <img className="about-img" src={Greeting}/>
+                    </div>
+                </div>
 
-            <h3>Custom Gift & Message Exchange</h3>
-            <p>Send and receive personalized pre-set messages and unique flower gifts.</p>
-            <div className="about-wrapper">
-                <img className="about-img" src={Gift}/>
-            </div>
+                <div className="feature">
+                    <h3>Custom Gift & Message Exchange</h3>
+                    <p>Send and receive personalized pre-set messages and unique flower gifts.</p>
+                    <div className="about-wrapper">
+                        <img className="about-img" src={Gift}/>
+                    </div>
+                </div>
 
-            <h3>Dynamic Garden Visualization</h3>
-            <p>Watch your virtual garden flourish as you encounter more people over time.</p>
-            <div className="garden-imgs">
-                <img className="about-img" src={Garden}/>
-                <img className="about-img" src={GardenProfile} />
+                <div className="feature">
+                    <h3>Dynamic Garden Visualization</h3>
+                    <p>Watch your virtual garden flourish as you encounter more people over time.</p>
+                    <div className="garden-imgs">
+                        <img className="about-img" src={Garden}/>
+                        <img className="about-img" src={GardenProfile} />
+                    </div>
+                </div>
+                
+                <div className="feature">
+                    <h3>Avatar Customization</h3>
+                    <p>Choose how you want to represent yourself to other users.</p>
+                    <div className="profile-imgs">
+                        <img className="about-img" src={ProfileScreenshot} />
+                        <img className="about-img" src={EditScreenshot} />
+                    </div>
+                </div>
+                
+                <div className="feature">
+                    <h3>Friends & Direct Messaging</h3>
+                    <p>Open up more extensive communication with users who you friend; optional and reversible.</p>
+                    <div className="message-imgs">
+                        <img className="about-img" src={InboxScreenshot} />
+                        <img className="about-img" src={MessageScreenshot} />
+                    </div>
+                </div>
+                
             </div>
-
-            <h3>Avatar Customization</h3>
-            <p>Choose how you want to represent yourself to other users.</p>
-            <div className="profile-imgs">
-                <img className="about-img" src={ProfileScreenshot} />
-                <img className="about-img" src={EditScreenshot} />
-            </div>
-
-            <h3>Friends & Direct Messaging</h3>
-            <p>Open up more extensive communication with users who you friend; optional and reversible.</p>
-            <div className="message-imgs">
-                <img className="about-img" src={InboxScreenshot} />
-                <img className="about-img" src={MessageScreenshot} />
-            </div>
+            
         
         </div>
     )

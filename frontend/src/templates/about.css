@@ -1,6 +1,44 @@
+.features-card {
+    display: flex;
+    flex-direction: row;
+    overflow-x: auto;
+    gap: 30px;
+    padding: 20px;
+
+    background-color: rgba(249, 249, 250, 0.637);
+    border-radius: 10px;
+    
+}
+
+.feature {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    justify-content: center;
+    align-items: center;
+
+    background-color: rgba(237, 233, 239, 0.457);
+    border: 3px solid;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.feature h3 {
+    height: 70px;
+    max-width: 300px;
+    width: 100%;
+    text-align: center;
+}
+
+.feature p {
+    width: 95%;
+    height: 100px;
+    text-align: justify;
+}
+
 .about-img {
     width: auto;
-    height: 350px;
+    height: 200px;
     border-radius: 8px;
     border: 5px solid rgba(70, 8, 65, 0.502);
 }
@@ -8,6 +46,9 @@
 .about-wrapper {
     display: flex;
     justify-content: center;
+    align-items: center;
+    height: 300px;
+    width: 300px;
 }
 
 .garden-imgs,
@@ -15,5 +56,7 @@
 .profile-imgs {
     display: flex;
     align-items: center;
-    justify-content: space-evenly;
+    justify-content: center;
+    height: 300px;
+    width: 300px;
 }
