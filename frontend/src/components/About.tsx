@@ -1,3 +1,14 @@
+import Greeting from '../assets/screenshots/greetings.png' 
+import Gift from '../assets/screenshots/gifts.png'
+import Garden from '../assets/screenshots/garden.png'
+import GardenProfile from '../assets/screenshots/gardenprofile.png'
+import ProfileScreenshot from '../assets/screenshots/profile.png'
+import EditScreenshot from '../assets/screenshots/editprofile.png'
+import InboxScreenshot from '../assets/screenshots/inbox.png'
+import MessageScreenshot from '../assets/screenshots/message.png'
+import '../templates/about.css'
+
+
 export default function About() {
     return (
         <div className="about-section">
@@ -26,18 +37,37 @@ export default function About() {
             <h2>Key Features</h2>
             <h3>Passive Virtual Encounters</h3>
             <p>Connect with nearby, active users naturally without the pressure of live text chatting.</p>
+            <div className="about-wrapper">
+                <img className="about-img" src={Greeting}/>
+            </div>
 
             <h3>Custom Gift & Message Exchange</h3>
             <p>Send and receive personalized pre-set messages and unique flower gifts.</p>
+            <div className="about-wrapper">
+                <img className="about-img" src={Gift}/>
+            </div>
 
             <h3>Dynamic Garden Visualization</h3>
             <p>Watch your virtual garden flourish as you encounter more people over time.</p>
+            <div className="garden-imgs">
+                <img className="about-img" src={Garden}/>
+                <img className="about-img" src={GardenProfile} />
+            </div>
 
             <h3>Avatar Customization</h3>
             <p>Choose how you want to represent yourself to other users.</p>
-            
+            <div className="profile-imgs">
+                <img className="about-img" src={ProfileScreenshot} />
+                <img className="about-img" src={EditScreenshot} />
+            </div>
+
             <h3>Friends & Direct Messaging</h3>
             <p>Open up more extensive communication with users who you friend; optional and reversible.</p>
+            <div className="message-imgs">
+                <img className="about-img" src={InboxScreenshot} />
+                <img className="about-img" src={MessageScreenshot} />
+            </div>
+        
         </div>
     )
 }
