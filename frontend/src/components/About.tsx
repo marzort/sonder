@@ -34,7 +34,7 @@ export default function About() {
                 moments and digital encounters.
             </p>
 
-            <h2>Key Features</h2>
+            <h2 className="features-title">Key Features</h2>
             <div className="features-card">
                 <div className="feature">
                     <h3>Passive Virtual Encounters</h3>
