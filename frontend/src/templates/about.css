@@ -1,3 +1,17 @@
+.overview-card {
+    background-color: rgba(130, 40, 182, 0.441);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.overview-blurb {
+    background-color: rgba(217, 174, 239, 0.765);
+    border: 3px solid;
+    border-radius: 8px;
+    padding: 10px;
+    line-height: 1.5;
+}
+
 .features-card {
     display: flex;
     flex-direction: row;
