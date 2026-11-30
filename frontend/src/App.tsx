@@ -46,7 +46,9 @@ function App() {
 
   const [prevScreen, setPrevScreen] = useState<'garden' | 'friends' | 'login'>('garden')
 
-  const [screen, setScreen] = useState<Screen>('profile')
+  const [screen, setScreen] = useState<Screen>(() => {
+    return window.location.pathname === '/about' ? 'about' : 'profile'
+  }) 
 
   const socketRef = useRef<WebSocket | null>(null)
 
@@ -243,7 +245,7 @@ function App() {
     >
       <div className="app-container">
 
-      {!profile && (
+      {!profile && screen !== 'about' && (
         <Launch 
           onLogin={handleLogin}
         /> 
@@ -255,6 +257,7 @@ function App() {
             <button
               className="navbar-brand"
               onClick={() => {
+                window.history.pushState({}, '', '/')
                 setScreen('profile')
                 setMenuOpen(false)
               }}
@@ -280,6 +283,7 @@ function App() {
                   <button
                     className={screen === 'profile' ? 'nav-link active' : 'nav-link'}
                     onClick={() => {
+                      window.history.pushState({}, '', '/')
                       setScreen('profile')
                       setMenuOpen(false)
                     }}
@@ -292,6 +296,7 @@ function App() {
                   <button
                     className={screen === 'explore' ? 'nav-link active' : 'nav-link'}
                     onClick={() => {
+                      window.history.pushState({}, '', '/')
                       setScreen('explore')
                       setMenuOpen(false)
                     }}
@@ -304,6 +309,7 @@ function App() {
                   <button
                     className={screen === 'garden' ? 'nav-link active' : 'nav-link'}
                     onClick={() => {
+                      window.history.pushState({}, '', '/')
                       setScreen('garden')
                       setMenuOpen(false)
                     }}
@@ -316,6 +322,7 @@ function App() {
                   <div 
                     className={screen === 'friends' ? 'nav-link active' : 'nav-link'}
                     onClick={() => {
+                      window.history.pushState({}, '', '/')
                       setScreen('friends')
                       setMenuOpen(false)
                     }}
@@ -339,6 +346,7 @@ function App() {
                   <div 
                     className={screen === 'messages' ? 'nav-link active' : 'nav-link'}
                     onClick={() => {
+                      window.history.pushState({}, '', '/')
                       setScreen('messages')
                       setMenuOpen(false)
                     }}
@@ -361,6 +369,7 @@ function App() {
                     <button 
                       className={screen === 'about' ? 'nav-link active' : 'nav-link' }
                       onClick={() => {
+                        window.history.pushState({}, '', '/about')
                         setScreen('about')
                         setMenuOpen(false)
                       }}
@@ -373,6 +382,7 @@ function App() {
                   <button
                     className="logout-button"
                     onClick={() => {
+                      window.history.pushState({}, '', '/')
                       setMenuOpen(false)
                       handleLogout()
                     }}
@@ -460,9 +470,7 @@ function App() {
 
       {screen === 'about' && (
         <div>
-          <About 
-
-          />
+          <About />
         </div>
         
       )}
