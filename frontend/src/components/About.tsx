@@ -86,7 +86,15 @@ export default function About() {
                 
             </div>
             
-        
+            <h2 className="powerpoint-title">Poster</h2>
+            <div className="powerpoint-section">
+                <iframe 
+                    className="powerpoint"
+                    src="https://docs.google.com/presentation/d/e/2PACX-1vRnVrNALxr2-DC2F1IvqJm2JhFsw76zB-lSIFpM6ovDCHPN2gBPdW53vSdwyf2JDg/pubembed?start=false&loop=false&delayms=3000" 
+                    allow="fullscreen"
+                >
+                </iframe>
+            </div>
         </div>
     )
 }
