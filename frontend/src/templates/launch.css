@@ -22,7 +22,14 @@
     margin: 0;
 }
 
-.to-about-button {
+.options-section {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.to-about-button,
+.link-to-about-page {
     display: flex;
     flex-direction: column;
     align-items: center;

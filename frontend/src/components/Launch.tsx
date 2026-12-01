@@ -75,11 +75,20 @@ function Launch({
                                 </div>
 
                                 <div className="options-section">
+                                    <div
+                                        className="link-to-about-page"
+                                        onClick={() => {window.open('/about', '_blank', 'noopener, noreferrer')}}
+                                    >
+                                        Learn More
+                                        <Kanban style={{ marginTop: '10px' }}/>
+                                        <Sparkles />
+                                    </div>
                                     <div 
                                         className="to-about-button"
                                         onClick={() => {setPage('login')}}
                                     >
-                                        <Kanban />
+                                        Log In
+                                        <Kanban style={{ marginTop: '10px' }}/>
                                         <Sparkles />
                                     </div> 
                                 </div>
